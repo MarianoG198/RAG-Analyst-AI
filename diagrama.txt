@@ -1,0 +1,10 @@
+rag-analyst
+├── app
+│   ├── main.py          # Tu API con FastAPI
+│   ├── core
+│   │   ├── engine.py    # Lógica de LangChain y RAG
+│   │   └── config.py    # Gestión de .env
+│   └── data            # Donde se guardará la DB vectorial (Chroma)
+├── documents           # PDFs para probar
+├── requirements.txt
+└── .env

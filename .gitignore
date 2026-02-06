@@ -1,0 +1,22 @@
+# Entorno Virtual
+venv/
+.venv/
+env/
+
+# Variables de Entorno (SEGURIDAD)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# FAISS Index (Es mejor que el usuario lo genere al subir su PDF)
+faiss_index/
+
+# Streamlit
+.streamlit/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
